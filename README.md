@@ -4,6 +4,10 @@
 
 本项目为独立社区工具，与 OpenAI 无关联，也不是 OpenAI 官方产品。
 
+## 下载
+
+在 [Releases 页面](https://github.com/Sniper-WHL/chatgpt-codex-network-check/releases/latest)下载 Windows 程序或 macOS 应用包。macOS 包尚未在真实 Mac 上运行验证，且未签名或公证。
+
 ## 功能
 
 - 检测 ChatGPT 网页、OpenAI 登录入口、Codex 网页及其标准后端、OpenAI API 认证入口。
